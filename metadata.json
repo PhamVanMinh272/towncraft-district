@@ -1,0 +1,6 @@
+{
+  "name": "Towncraft District — Virtual World Map & Asset Studio",
+  "description": "Interactive 2.5D virtual town map and modular asset studio for immersive English vocabulary and scenario learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
